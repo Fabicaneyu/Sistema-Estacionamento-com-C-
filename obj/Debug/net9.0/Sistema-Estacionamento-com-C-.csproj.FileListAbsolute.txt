@@ -1,0 +1,15 @@
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\bin\Debug\net9.0\Sistema-Estacionamento-com-C-.exe
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\bin\Debug\net9.0\Sistema-Estacionamento-com-C-.deps.json
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\bin\Debug\net9.0\Sistema-Estacionamento-com-C-.runtimeconfig.json
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\bin\Debug\net9.0\Sistema-Estacionamento-com-C-.dll
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\bin\Debug\net9.0\Sistema-Estacionamento-com-C-.pdb
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.AssemblyInfoInputs.cache
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.AssemblyInfo.cs
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.csproj.CoreCompileInputs.cache
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.sourcelink.json
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.dll
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\refint\Sistema-Estacionamento-com-C-.dll
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.pdb
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\Sistema-Estacionamento-com-C-.genruntimeconfig.cache
+C:\Users\Fabiola\Documents\Sistema-Estacionamento-com-C-\obj\Debug\net9.0\ref\Sistema-Estacionamento-com-C-.dll
